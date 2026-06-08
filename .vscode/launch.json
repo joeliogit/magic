@@ -1,0 +1,109 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "📊 Ver estadísticas del dataset",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/phase1_data_acquisition/serial_reader/serial_capture.py",
+            "args": ["--stats"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "⭕ Capturar gesto: circle",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/phase1_data_acquisition/serial_reader/serial_capture.py",
+            "args": [
+                "--port", "/dev/ttyUSB0",
+                "--gesture", "circle",
+                "--samples", "50"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "⬛ Capturar gesto: square",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/phase1_data_acquisition/serial_reader/serial_capture.py",
+            "args": [
+                "--port", "/dev/ttyUSB0",
+                "--gesture", "square",
+                "--samples", "50"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "⚡ Capturar gesto: zap",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/phase1_data_acquisition/serial_reader/serial_capture.py",
+            "args": [
+                "--port", "/dev/ttyUSB0",
+                "--gesture", "zap",
+                "--samples", "50"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "➡️ Capturar gesto: left_right",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/phase1_data_acquisition/serial_reader/serial_capture.py",
+            "args": [
+                "--port", "/dev/ttyUSB0",
+                "--gesture", "left_right",
+                "--samples", "50"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "⬇️ Capturar gesto: up_down",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/phase1_data_acquisition/serial_reader/serial_capture.py",
+            "args": [
+                "--port", "/dev/ttyUSB0",
+                "--gesture", "up_down",
+                "--samples", "50"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "⚡ Capturar gesto: zigzag",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/phase1_data_acquisition/serial_reader/serial_capture.py",
+            "args": [
+                "--port", "/dev/ttyUSB0",
+                "--gesture", "zigzag",
+                "--samples", "50"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "🌀 Capturar gesto: spiral",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/phase1_data_acquisition/serial_reader/serial_capture.py",
+            "args": [
+                "--port", "/dev/ttyUSB0",
+                "--gesture", "spiral",
+                "--samples", "50"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "😶 Capturar gesto: idle (sin movimiento)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/phase1_data_acquisition/serial_reader/serial_capture.py",
+            "args": [
+                "--port", "/dev/ttyUSB0",
+                "--gesture", "idle",
+                "--samples", "100"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}
